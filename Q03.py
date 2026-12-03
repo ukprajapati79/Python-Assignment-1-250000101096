@@ -1,0 +1,5 @@
+# Q3: Write a Python program to display multiple lines of text using a single print statement.
+
+print("""Python is easy to learn.
+It is a high-level programming language.
+It is widely used in many fields.""")
